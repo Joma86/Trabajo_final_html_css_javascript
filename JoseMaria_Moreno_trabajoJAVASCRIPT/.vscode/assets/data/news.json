@@ -1,0 +1,14 @@
+{
+  "noticias": [
+    {
+      "titulo": "El futuro de la construcción",
+      "resumen": "La construcción modular y los contenedores marítimos están cambiando la forma en que se construyen los edificios. Estos métodos son eficientes, rentables y sostenibles. La construcción modular y los contenedores marítimos son el futuro de la construcción y es importante estar al día con las últimas tendencias del sector para ofrecer las mejores soluciones a nuestros clientes.",
+      "url": "https://www.dracontainers.com/blog/diseno-funcionalidad/construccion-modular-con-contenedores-maritimos"
+    },
+    {
+      "titulo": "Normativa APQ para contenedores",
+      "resumen": "Según RAPQ, todos los contenedores modulares deben cumplir con el Reglamento Europeo de Productos de la Construcción (Reglamento (UE) nº 305/2011, en adelante RPC).Dicho RPC contempla diferentes sistemas de evaluación y verificación de la constancia de las prestaciones (EVPC) según el producto de construcción del que se trate, siendo los contenedores modulares del sistema 2 +.",
+      "url": "https://www.seguridad-laboral.es/actualidad/cumple-su-contenedor-modular-con-la-normativa-apq-y-el-marcado-ce_20250506.html"
+    }
+  ]
+}

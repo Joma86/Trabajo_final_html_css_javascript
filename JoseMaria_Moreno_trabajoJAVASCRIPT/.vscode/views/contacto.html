@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="En Casas Modulares Joma SL ofrecemos nuestra larga experiencia de mas de 25 años en el sector de la venta de casas modulares, para que haga realidad sus proyectos. Cuenta con nuestra orientacion, consejos y profesionalidad para llevarlos a cabo. Nuestros clientes nos avalan.">
+    <meta name="keywords" content="Casas modulares, Contenedores">
+    <meta name="author" content="Joma Moreno">
+    <meta name="lang" content="es">
+    <meta name="revisit-after" content="7 days">
+    <meta name="category" content="Casas Modulares">
+    
+    <!--Favicon-->
+    <link rel="icon" type="image/x-icon" href="../Favicon.ico?v=2">
+
+    <!--Css-->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css"/>
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <title>Contacto</title>
+</head>
+<body>
+
+    <!--Cabecera-->
+
+    <header>
+        <nav>
+
+            <!--Logo y Titulo-->
+
+            <img class="logo" src="../assets/icons/logo.png" alt="Logotipo de la empresa" width="40" height="40">
+            <h1 class="titulo">Casas Modulares Joma SL</h1>
+
+            <!--Barra de navegación-->
+
+            <div class="links-navbar" id="links-navbar">
+                <a class="enlace" href="../index.html">Inicio</a>
+                <a class="enlace" href="galeria.html">Galeria</a>
+                <a class="enlace" href="presupuesto.html">Presupuesto</a>
+                <a class="enlace activo" href="#">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!--Sección principal-->
+
+    <main class="contacto-main">
+
+        <!--Mapa dinámico-->
+        <div id="map"></div>
+
+        <!--Datos de contacto-->
+        <fieldset id="caja-contacto">
+            <legend>Datos de contacto</legend>
+            <h2 id="h2-contacto">Puede ponerse en contacto con nosotros utilizando cualquiera de las siguientes vías.</h2>
+            <h3 class="h3-contacto">Telefono</h3>
+            <p>Fijo: 966 703 294 / Móvil: 672 385 471</p>
+            <h3 class="h3-contacto">Correo electrónico</h3>
+            <p>contenedoresjomasl@gmail.com</p>
+            <div class="redes-contacto">
+                <h3 class="h3-contacto">Redes sociales:</h3>
+                <ul id="lista-contacto">
+                    <li class="li-contacto">
+                        <img class="logo3" src="../assets/icons/instagram.svg" alt="Icono de Instagram" width="800" height="800">
+                        <a class="links-contacto" href="https://www.instagram.com/joma_moreno_miralles">Instagram</a>
+                    </li>
+                    <li class="li-contacto">
+                        <img class="logo3" src="../assets/icons/telegram.svg" alt="Icono de Telegram" width="800" height="800">
+                        <a class="links-contacto" href="https://t.me/Joma_Moreno">Telegram</a>
+                    </li>
+                    <li class="li-contacto">
+                        <img class="logo3" src="../assets/icons/linkedin.svg" alt="Icono de Linkedin" width="800" height="800">
+                        <a class="links-contacto" href="https://www.linkedin.com">Linkedin</a>
+                    </li>
+                </ul>
+            </div>
+            
+        </fieldset>
+    </main>
+
+    <footer>
+
+        <!--Pie de página-->
+
+        <p>&copy; Copyright Contenedores Joma Sl 2025</p>
+        <div class="pie">
+            <p>Síguenos en:</p>
+            <img class="logo1" src="../assets/icons/facebook.svg" alt="Logotipo de Facebook" width="800" height="800">
+            <a class="enlace1" href="https://www.facebook.com/campingbungalows.labolera">Facebook</a>
+            <img class="logo2" src="../assets/icons/youtube.svg" alt="Logotipo de Youtube" width="800" height="800"> 
+            <a class="enlace1" href="https://www.youtube.com/watch?v=E3QV-Q6gMbI&list=PL3ANikm00BsQ8XFvS35hcydenPT0xJxWL&ab_channel=fischerIb%C3%A9rica">Youtube</a> 
+        </div>
+
+    </footer>
+
+    <!--JavaScript-->
+        
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="../js/contacto.js"></script>
+</body>
+</html>

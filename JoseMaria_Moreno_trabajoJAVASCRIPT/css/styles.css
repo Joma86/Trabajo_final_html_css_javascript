@@ -1,0 +1,465 @@
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* ESTILOS GENERALES *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --negro: black;
+    --segoe: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    background-image: url(../assets/images/fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h2 {
+    margin: 100px auto;
+    font-size: clamp(12px, 5vw, 48px);
+}
+
+
+/***** ESTILOS DE LA CABECERA *****/
+
+header {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+.logo{
+    width: 70px;
+    height: 50px;
+}
+
+.titulo {
+    background: linear-gradient(to left bottom, rgb(160, 208, 255), rgb(28, 65, 288), rgb(16, 1, 12));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 50px;
+}
+
+
+/***** ESTILOS DE LA BARRA DE NAVEGACION *****/
+
+nav {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.links-navbar {
+    display: flex;
+    gap: 50px;
+}
+
+.enlace {
+    font-size: 18px;
+    text-decoration: none;
+    color: blue;
+    cursor: pointer;
+    transition: all .4s ease;
+}
+
+.enlace:hover {
+    transform: translateY(-3px);
+    color: rgb(4, 235, 235);
+}
+
+.activo {
+    color: var(--negro);
+    font-weight: 800;
+    font-size: 28px;
+}
+
+
+/***** ESTILOS DE LA FLECHA ARRIBA *****/
+
+.icono-top {
+    position: fixed;
+    bottom: 140px;
+    right: 50px;
+    width: auto;
+    height: 40px;
+    transition: all .4s ease-in-out;
+    cursor: pointer;
+}
+
+.icono-top:hover {
+    transform: translateY(-5px);
+}
+
+
+/***** PIE DE PAGINA *****/
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    background-color: var(--negro);
+    color: antiquewhite;
+}
+
+.enlace1 {
+    color: white;
+}
+
+.pie {
+    font-size: 18px;
+}
+
+.logo1 {
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+}
+
+.logo2 {
+    width: 40px;
+    height: 40px;
+}
+
+
+
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* PAGINA INICIO *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+
+
+/* PAGINA PRINCIPAL */
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.section-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 75%;
+    margin-bottom: 150px;
+    gap: 40px;
+}
+
+.h3-section {
+    margin-bottom: 1em;
+    font-size: clamp(2vw, 4vw, 40px);
+}
+
+.section-text {
+    font-size: clamp(14px, 1.2vw, 30px);
+    letter-spacing: 0.1em;
+    line-height: 1.5em;
+    font-family: var(--segoe);
+}
+
+.img-section {
+    width: 100%;
+    height: auto;
+}
+
+.h3-section-news {
+    margin-bottom: 1em;
+    font-size: clamp(1vw, 2vw, 40px);
+    text-align: center;
+}
+
+.section-news {
+    display: grid;
+    grid-template-columns: repeat(2);
+    width: 60%;
+    margin-bottom: 1em;
+    font-size: clamp(1em, 1.2vw, 30px);
+    letter-spacing: 0.1em;
+    line-height: 1.5em;
+    font-family: var(--segoe);
+}
+
+
+
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-* PAGINA GALERIA *-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+
+
+.cont-imag-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.contenedor-imagenes {
+    display: flex;
+    align-items: center;
+    width: 80%;
+    max-width: 1200px;
+}
+
+.cont-imag {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    transition: all 0.4s ease-in-out;
+}
+
+.caja {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: rgb(214, 155, 18);
+    color: white;
+}
+
+.caja.activa {
+    flex: 3;
+    transform: scale(1.2);
+    z-index: 10;
+}
+
+.caja.inactiva {
+    opacity: 0.4;
+    transform: scale(0.8);
+}
+
+.previa, 
+.siguiente {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 65%;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.previa {
+    left: 5px;
+    background-color: rgb(209, 220, 223);
+}
+
+.siguiente {
+    right: 5px;
+    background-color: rgb(232, 245, 247);
+}
+
+
+/***** PUNTOS DE LAS FOTOS *****/
+
+.contenedor-puntos {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.punto {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 50%;
+    margin: 0 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.punto.activo {
+    background-color: #333;
+}
+
+
+
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* PAGINA PRESUPUESTO *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+
+
+.presupuesto-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+/***** ESTILOS DEL FORMULARIO *****/
+
+legend {
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+fieldset {
+    height: auto;
+    width: 1000px;
+    margin: 15px;
+    padding: 20px 40px;
+    border: 2px solid var(--negro);
+    box-shadow: 1px 7px 10px 2px rgb(50, 70, 180);
+}
+
+fieldset div {
+    display: flex;
+}
+
+fieldset > div:not(:last-child) {
+    margin-bottom: 15px;
+}
+
+fieldset div label {
+    padding: 8px;
+}
+
+fieldset > div > label {
+    flex: 1 0 120px;
+    max-width: 220px;
+}
+
+fieldset div input {
+    padding: 15px;
+}
+
+.caja-input {
+    width: 60%;
+}
+
+label {
+    margin-left: 5px;
+}
+
+input[type="checkbox"] {
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.form-privacity {
+    display: flex;
+    justify-content: space-between;
+    transition: all .1s ease-in-out;
+    box-shadow: 1px 7px 10px 2px rgb(50, 70, 180);
+}
+
+.botones {
+    cursor: pointer;
+    gap: 50px;
+}
+
+button {
+    padding: 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: darkgray;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.10);
+    background-color: rgb(60, 189, 60);
+    color: #333;
+}
+
+
+
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* PAGINA CONTACTO *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+
+
+.contacto-main {
+    display: flex;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+#map {
+    z-index: 90;
+    width: 600px;
+    height: 600px;
+}
+
+#caja-contacto {
+    width: 55%;
+    border: 2px solid var(--negro);
+    background-color: aliceblue;
+}
+
+#h2-contacto {
+    margin-bottom: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.h3-contacto {
+    margin-top: 60px;
+    margin-bottom: 15px;
+}
+
+#lista-contacto {
+    list-style-type: none;
+}
+
+.redes-contacto {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo3 {
+    width: 25px;
+    height: 25px;
+}
+
+.li-contacto {
+    height: 40px;
+    margin-bottom: 20px;
+}
+
+.links-contacto {
+    transition: all .4s ease;
+    padding: 10px;
+    text-decoration: none;
+    color: blue;
+    cursor: pointer;
+    transition: all .4s ease-in-out;
+}
+
+.links-contacto:hover {
+    transform: translateX(-3px);
+    color: rgb(4, 235, 235);
+}
+
+
+
+
+

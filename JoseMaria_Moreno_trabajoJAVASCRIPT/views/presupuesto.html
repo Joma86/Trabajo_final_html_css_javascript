@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="En Casas Modulares Joma SL ofrecemos nuestra larga experiencia de mas de 25 años en el sector de la venta de casas modulares, para que haga realidad sus proyectos. Cuenta con nuestra orientacion, consejos y profesionalidad para llevarlos a cabo. Nuestros clientes nos avalan.">
+    <meta name="keywords" content="Casas modulares, Contenedores">
+    <meta name="author" content="Joma Moreno">
+    <meta name="lang" content="es">
+    <meta name="revisit-after" content="7 days">
+    <meta name="category" content="Casas Modulares">
+    
+    <!--Favicon-->
+    <link rel="icon" type="image/x-icon" href="../Favicon.ico?v=2">
+
+    <!--Css-->
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <title>Presupuesto</title>
+</head>
+<body>
+
+    <!--Cabecera-->
+
+    <header>
+        <nav>
+
+            <!--Logo y Titulo-->
+            <img class="logo" src="../assets/icons/logo.png" alt="Logotipo de la empresa" width="40" height="40">
+            <h1 class="titulo">Casas Modulares Joma SL</h1>
+
+            <!--Barra de navegación-->
+            <div class="links-navbar" id="links-navbar">
+                <a class="enlace" href="../index.html">Inicio</a>
+                <a class="enlace" href="galeria.html">Galeria</a>
+                <a class="enlace activo" href="#">Presupuesto</a>
+                <a class="enlace" href="contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!--Sección principal-->
+
+    <!--Formulario-->
+    <main class="presupuesto-main">
+        <h2>Formulario de Solicitud de Presupuesto</h2>
+
+        <form id="formulario" name="formulario" method="post" action="base-de-datos.php">
+
+            <!--Datos personales-->
+            <fieldset>
+                <legend>| Datos |</legend>
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" class="caja-input" name="nombre" placeholder="Escriba su nombre" title="Escriba solo letras y entre 3 y 15 caracteres" autocomplete="name">
+                </div>
+                <div>
+                    <label for="apellidos">Apellidos</label>
+                    <input type="text" id="apellidos" class="caja-input" name="apellidos" placeholder="Escriba sus apellidos" title="Escriba solo letras y entre 4 y 40 caracteres">
+                </div>
+                <div>
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" class="caja-input" name="telefono" placeholder="Escriba su teléfono" title="Escriba solo números y exactamente 9 dígitos" autocomplete="tel">
+                </div>
+                <div>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" class="caja-input" name="email" placeholder="Escriba su correo electrónico" title="Escriba un correo electrónico válido" autocomplete="email">
+                </div>
+            </fieldset>
+
+            <!--Presupuesto-->
+            <fieldset>
+                <legend>| Presupuesto |</legend>
+                <div>
+                    <label for="producto">Seleccione una opción</label>
+                    <select name="producto" id="producto" class="caja-input" required>
+                        <option value="">--Tamaño de contenedor y precio--</option>
+                        <option value="2000">Contenedor de 5x2 - 2000€</option>
+                        <option value="4000">Contenedor de 8x2 - 4000€</option>
+                        <option value="6000">Contenedor de 10x3 - 6000€</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="plazo">Plazo de entrega (meses)</label>
+                    <input type="number" id="plazo" class="caja-input" min="1" max="24" value="1" name="plazo" placeholder="Elija un tiempo de entrega (en meses)" required>
+                </div>
+                <div class="form-extras">
+                    <label>Elija los extras</label>
+                    <label>
+                        <input type="checkbox" class="extra" value="300">3 ventanas 300€
+                    </label>
+                    <label>
+                        <input type="checkbox" class="extra" value="500">Aislamiento 500€
+                    </label>
+                    <label>
+                        <input type="checkbox" class="extra" value="200">Base de hormigón 200€
+                    </label>
+                    <label>
+                        <input type="checkbox" class="extra" value="150">Aire acondicionado 150€
+                    </label>
+                </div>
+
+                <div id="presupuesto">Presupuesto estimado: 0€</div>
+
+            </fieldset>
+
+            <!--Privacidad-->
+            <fieldset class="form-privacity">
+                <legend>| Acepta las condiciones y envía la solicitud |</legend>
+                <div>
+                    <label for="privacidad">He leído y acepto la política de privacidad</label>
+                    <input type="checkbox" id="privacidad" name="privacidad" title="Debe aceptar la política de privacidad para enviar la solicitud">
+                </div>
+
+                <!--Botones Enviar y Borrar-->
+                <div class="botones">
+                    <button type="reset" id="borrar">Borrar</button>
+                    <button type="submit" id="enviar">Enviar solicitud</button>
+                </div>
+
+            </fieldset>
+        </form>
+
+    </main>
+
+    <footer>
+
+        <!--Pie de página-->
+
+        <p>&copy; Copyright Contenedores Joma Sl 2025</p>
+        <div class="pie">
+            <p>Síguenos en:</p>
+            <img class="logo1" src="../assets/icons/facebook.svg" alt="Logotipo de Facebook" width="800" height="800">
+            <a class="enlace1" href="https://www.facebook.com/campingbungalows.labolera">Facebook</a>
+            <img class="logo2" src="../assets/icons/youtube.svg" alt="Logotipo de Youtube" width="800" height="800"> 
+            <a class="enlace1" href="https://www.youtube.com/watch?v=E3QV-Q6gMbI&list=PL3ANikm00BsQ8XFvS35hcydenPT0xJxWL&ab_channel=fischerIb%C3%A9rica">Youtube</a> 
+        </div>
+
+    </footer>
+        
+    <!--JavaScript-->
+
+    <script src="../js/presupuesto.js"></script>
+</body>
+</html>
